@@ -1,0 +1,37 @@
+{
+  "heartbeat": {
+    "sounds": [
+      "nightmare:heartbeat"
+    ]
+  },
+  "whisper": {
+    "sounds": [
+      "nightmare:whisper"
+    ]
+  },
+  "scream": {
+    "sounds": [
+      "nightmare:scream"
+    ]
+  },
+  "growl": {
+    "sounds": [
+      "nightmare:growl"
+    ]
+  },
+  "giggle": {
+    "sounds": [
+      "nightmare:giggle"
+    ]
+  },
+  "jumpscare": {
+    "sounds": [
+      "nightmare:jumpscare"
+    ]
+  },
+  "drone": {
+    "sounds": [
+      "nightmare:drone"
+    ]
+  }
+}
